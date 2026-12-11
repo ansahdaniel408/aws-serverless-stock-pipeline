@@ -1,0 +1,11 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "DisablePipelineSchedule",
+      "Effect": "Allow",
+      "Action": "events:DisableRule",
+      "Resource": "arn:aws:events:us-east-2:ACCOUNT_ID:rule/stock-pipeline-daily"
+    }
+  ]
+}

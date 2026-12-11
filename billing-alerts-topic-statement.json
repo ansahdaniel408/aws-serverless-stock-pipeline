@@ -1,0 +1,10 @@
+{
+  "Sid": "AllowAWSBudgetsToPublish",
+  "Effect": "Allow",
+  "Principal": { "Service": "budgets.amazonaws.com" },
+  "Action": "SNS:Publish",
+  "Resource": "arn:aws:sns:us-east-2:ACCOUNT_ID:billing-alerts",
+  "Condition": {
+    "StringEquals": { "aws:SourceAccount": "ACCOUNT_ID" }
+  }
+}
