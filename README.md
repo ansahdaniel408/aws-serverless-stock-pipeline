@@ -42,15 +42,15 @@ Sample output from about 100 trading days of data for 10 stocks (Aug–Dec 2026)
 
 **Trend signals (Q2):** 8 of 10 stocks and the S&P 500 ETF (SPY) traded below both their 20-day and 50-day moving averages, which points to a broad market pullback. Visa (V) was the only stock in an uptrend.
 
-![Moving average trend signals](screenshots/q2-trend-signals.png)
+<img width="1526" height="345" alt="Q2 (trends)" src="https://github.com/user-attachments/assets/d8e032ef-c829-4546-a7bb-18a181089707" />
 
 **Maximum drawdown (Q6):** Visa had the smallest peak-to-trough decline (-7.95%). NVDA had the largest (-47.53%).
 
-![Maximum drawdown by stock](screenshots/q6-max-drawdown.png)
+<img width="1536" height="336" alt="Q6 (drawdown)" src="https://github.com/user-attachments/assets/09e7c14f-79d2-4efb-bba3-5183f5e11d7f" />
 
 **Correlation of daily returns (Q7):** the banks move together (BAC–JPM 0.76, GS–JPM 0.70), so holding several of them gives less diversification than it seems. Apple had low correlation with the banks (about 0.33–0.36).
 
-![Return correlation between stocks](screenshots/q7-correlation.png)
+<img width="1538" height="856" alt="Q7 (correlation)" src="https://github.com/user-attachments/assets/c8fc6831-b39f-4b00-8fd9-5f492f7da1d2" />
 
 ## Design decisions
 
